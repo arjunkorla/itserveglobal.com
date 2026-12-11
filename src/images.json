@@ -1,0 +1,437 @@
+{
+ "hero-build": {
+  "title": "Free code computer screen image",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/5924954/photo-image-background-public-domain-technology",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   683
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Source code on a monitor in a dark office",
+  "used_for": "Home hero slide 1 (Build)",
+  "openverse_id": "5e3be13b-b225-4d55-971d-6630106b5108"
+ },
+ "hero-run": {
+  "title": "Free computer server room image",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/5906639/photo-image-light-desktop-wallpapers-public-domain",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   576
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Rows of illuminated server racks in a data centre",
+  "used_for": "Home hero slide 2 (Run)",
+  "openverse_id": "58f92c3a-d455-4941-9aa0-d7638ec004bf"
+ },
+ "hero-connect": {
+  "title": "Free optical fiber HD image",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/5925623/photo-image-background-light-public-domain",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   727
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Fibre-optic strands glowing with light",
+  "used_for": "Home hero slide 3 (Modernise); brand texture",
+  "openverse_id": "631564e8-2341-45be-8cb6-6c49013d5d12"
+ },
+ "svc-custom": {
+  "title": "Coding on a computer screen",
+  "creator": "Markus Spiske",
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/432709/free-photo-image-java-source-code-computer-programming",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   694
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Laptop displaying lines of application code",
+  "used_for": "Custom Software Development",
+  "openverse_id": "004e7138-a7fb-433b-bbb1-e6be109bb471"
+ },
+ "svc-mobile": {
+  "title": "Free smartphone screen mockup photo",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/5909353/image-public-domain-mockup-free",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   683
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Hands holding a smartphone above a desk",
+  "used_for": "Mobile Application Development",
+  "openverse_id": "a7586d6a-429f-4a09-bcb4-ecf94d48db1e"
+ },
+ "svc-opd": {
+  "title": "Office Graph",
+  "creator": "Matt Moloney",
+  "creator_url": "https://mjmolo.com",
+  "source": "stocksnap",
+  "landing": "https://stocksnap.io/photo/office-graph-A6SRWIRDWR",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   960,
+   640
+  ],
+  "widths": [
+   640
+  ],
+  "alt": "A hand sketching a product diagram on a glass board",
+  "used_for": "Outsourced Product Development",
+  "openverse_id": "352cad78-4cff-49b2-a48f-6ac83d77df48"
+ },
+ "svc-maintenance": {
+  "title": "Free networking cables image",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/5918994/image-background-public-domain-technology",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   683
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Neatly patched network cables in a server rack",
+  "used_for": "Software Maintenance Services",
+  "openverse_id": "2f30dc89-2c67-4e6d-a678-cc4bfcdf12f6"
+ },
+ "svc-reengineering": {
+  "title": null,
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/5942848/free-public-domain-cc0-photo",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   683
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Technical blueprint with a ruler",
+  "used_for": "Reengineering and Migration",
+  "openverse_id": "3aca9e34-0b49-4f23-b206-0311f2107278"
+ },
+ "svc-qa": {
+  "title": "Free magnifying glass newspaper photo",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/5904368/photo-image-public-domain-black-newspaper",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   683
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Magnifying glass examining printed text",
+  "used_for": "Software QA and Testing",
+  "openverse_id": "03570a83-6e05-489b-96a7-20fd5050940a"
+ },
+ "svc-overview": {
+  "title": "Laptop Keyboard",
+  "creator": "One Idea LLC",
+  "creator_url": "https://www.one-idea.com",
+  "source": "stocksnap",
+  "landing": "https://stocksnap.io/photo/laptop-keyboard-QGU10TMNPE",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   960,
+   640
+  ],
+  "widths": [
+   640
+  ],
+  "alt": "Laptop keyboard glowing in the dark",
+  "used_for": "Services overview hero",
+  "openverse_id": "44792dd5-20c3-4850-8bb6-2244d4071250"
+ },
+ "ind-egovernance": {
+  "title": "Hand Nail",
+  "creator": "timothy muza",
+  "creator_url": "https://stocksnap.io/author/226",
+  "source": "stocksnap",
+  "landing": "https://stocksnap.io/photo/hand-nail-1942FD49BF",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   960,
+   641
+  ],
+  "widths": [
+   640
+  ],
+  "alt": "A person using a touch-screen tablet",
+  "used_for": "Industry: eGovernance",
+  "openverse_id": "e231714f-476b-4621-b906-7a6bea3188e5"
+ },
+ "ind-automobiles": {
+  "title": "Mercedes-Benz U.S. International Plant located",
+  "creator": "Carol M Highsmith",
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/421769/free-photo-image-manufacturing-factory-industrial",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   683
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Industrial robots on an automotive production line",
+  "used_for": "Industry: Automobiles",
+  "openverse_id": "7d9844ec-8ab8-4461-b61c-31ccd8ab0997"
+ },
+ "ind-healthcare": {
+  "title": "Hospital Surgery room",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/5917060/image-light-public-domain-green",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   683
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Modern hospital operating theatre with medical equipment",
+  "used_for": "Industry: Healthcare",
+  "openverse_id": "72d4fed4-4855-425f-ae49-2c5c05f27352"
+ },
+ "ind-infrastructure": {
+  "title": "Night Dark",
+  "creator": "Joey Kyber",
+  "creator_url": "https://stocksnap.io/author/33383",
+  "source": "stocksnap",
+  "landing": "https://stocksnap.io/photo/night-dark-H01L2BILXC",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   960,
+   640
+  ],
+  "widths": [
+   640
+  ],
+  "alt": "Highway light trails leading into a city at night",
+  "used_for": "Industry: Infrastructure",
+  "openverse_id": "30d3c9eb-485b-4144-9931-72ba51c40a3e"
+ },
+ "ind-mining": {
+  "title": "U.S. Department of Agriculture (USDA)",
+  "creator": "U.S. Department of Agriculture",
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/3306154/free-photo-image-mining-mine-truck",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1300,
+   867
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Haul truck carrying ore in an open-pit mine",
+  "used_for": "Industry: Mining",
+  "openverse_id": "39a4d70f-d0ae-4531-a004-34d090d34384"
+ },
+ "ind-power": {
+  "title": "Electric transmission tower power lines",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/6019946/photo-image-public-domain-blue-post",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   682
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Electricity transmission tower at dusk",
+  "used_for": "Industry: Power Generation & Transmission",
+  "openverse_id": "682e6bcb-1d3d-43b6-a9fe-dd5359f65363"
+ },
+ "industry-hero": {
+  "title": "Electric transmission tower power lines",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/6025734/photo-image-public-domain-post-technology",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   678
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Power lines and towers against an evening sky",
+  "used_for": "Industry page hero",
+  "openverse_id": "b4dffc04-e53e-4fcf-b049-a4709c5d8528"
+ },
+ "team": {
+  "title": "Office Graph",
+  "creator": "Matt Moloney",
+  "creator_url": "https://mjmolo.com",
+  "source": "stocksnap",
+  "landing": "https://stocksnap.io/photo/office-graph-IENAONKVKD",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   960,
+   640
+  ],
+  "widths": [
+   640
+  ],
+  "alt": "A hand drawing a growth chart on a whiteboard",
+  "used_for": "Team ITSG",
+  "openverse_id": "10a418dc-8228-4712-a49a-2b46dcde87c1"
+ },
+ "careers": {
+  "title": "Computer Keyboard",
+  "creator": "Nielsen Ramon",
+  "creator_url": "https://stocksnap.io/author/53529",
+  "source": "stocksnap",
+  "landing": "https://stocksnap.io/photo/computer-keyboard-9MHDC2YZ9V",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   960,
+   640
+  ],
+  "widths": [
+   640
+  ],
+  "alt": "A desk with a glass terrarium of succulents beside a keyboard, by a bright window",
+  "used_for": "Careers",
+  "openverse_id": "88af2f38-df4f-41d4-96b8-41e777d72444"
+ },
+ "partners": {
+  "title": "Free optical fiber HD image",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/5925477/photo-image-background-light-public-domain",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   683
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "Points of light at the ends of fibre-optic strands",
+  "used_for": "Partners",
+  "openverse_id": "b1db91df-ffe5-4022-b953-1edb56cb91c4"
+ },
+ "texture-dark": {
+  "title": "Fiber Optic",
+  "creator": null,
+  "creator_url": null,
+  "source": "rawpixel",
+  "landing": "https://www.rawpixel.com/image/3286376/free-photo-image-awesome-cc0-creative-commons",
+  "license": "cc0",
+  "license_version": "1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_size": [
+   1024,
+   683
+  ],
+  "widths": [
+   640,
+   1024
+  ],
+  "alt": "",
+  "used_for": "Decorative background (404, CTA)",
+  "openverse_id": "0b680c9e-75ac-440f-87cd-58f0c058af47"
+ }
+}
